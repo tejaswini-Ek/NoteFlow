@@ -1,0 +1,440 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f6f9;
+    color: #222;
+}
+
+.navbar {
+    background: #222;
+    color: white;
+    padding: 18px 6%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navbar-brand a {
+    color: white;
+    text-decoration: none;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.navbar-links {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.navbar-links a {
+    color: white;
+    text-decoration: none;
+}
+
+button {
+    padding: 10px 16px;
+    border: none;
+    border-radius: 5px;
+    background: #2563eb;
+    color: white;
+    cursor: pointer;
+}
+
+button:hover {
+    opacity: 0.85;
+}
+
+.dashboard-container {
+    max-width: 1100px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+.dashboard-container h1 {
+    margin-bottom: 25px;
+}
+
+.note-form {
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    margin-bottom: 30px;
+}
+
+.note-form h2 {
+    margin-bottom: 20px;
+}
+
+.note-form input,
+.note-form textarea {
+    display: block;
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.note-form textarea {
+    min-height: 100px;
+    resize: vertical;
+}
+
+.note-form button {
+    margin-right: 10px;
+}
+
+.notes-section h2 {
+    margin-bottom: 20px;
+}
+
+.notes-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.note-card {
+    background: white;
+    padding: 22px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+.note-card h3 {
+    margin-bottom: 12px;
+}
+
+.note-card p {
+    margin-bottom: 20px;
+    white-space: pre-wrap;
+}
+
+.note-actions {
+    display: flex;
+    gap: 10px;
+}
+
+.note-actions button:last-child {
+    background: #dc2626;
+}
+
+.success-message {
+    color: green;
+    margin-bottom: 15px;
+}
+
+.error-message {
+    color: red;
+    margin-bottom: 15px;
+}
+
+@media (max-width: 600px) {
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .navbar-links {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .dashboard-container {
+        margin: 20px auto;
+    }
+}
+
+/* Authentication Pages */
+
+.auth-page {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    background: #f1f5f9;
+}
+
+.auth-card {
+    width: 100%;
+    max-width: 430px;
+    background: white;
+    padding: 35px;
+    border-radius: 12px;
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.08);
+}
+
+.auth-card h1 {
+    text-align: center;
+    margin-bottom: 10px;
+    color: #1e293b;
+}
+
+.auth-subtitle {
+    text-align: center;
+    color: #64748b;
+    margin-bottom: 28px;
+}
+
+.auth-card form label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+}
+
+.auth-card form input {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 18px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    outline: none;
+}
+
+.auth-card form input:focus {
+    border-color: #2563eb;
+}
+
+.password-field {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.password-field input {
+    padding-right: 65px;
+}
+
+.password-toggle {
+    position: absolute;
+    right: 8px;
+    top: 0;
+    margin-top: 8px;
+    padding: 6px 10px;
+    background: transparent;
+    color: #2563eb;
+}
+
+.auth-button {
+    width: 100%;
+    padding: 13px;
+    margin-top: 8px;
+    background: #2563eb;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.auth-button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.auth-footer {
+    text-align: center;
+    margin-top: 22px;
+    color: #64748b;
+}
+
+.auth-footer a {
+    color: #2563eb;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+@media (max-width: 480px) {
+    .auth-card {
+        padding: 25px 20px;
+    }
+}
+
+/* Search, Filter and Sort */
+
+.notes-controls {
+    display: flex;
+    gap: 12px;
+    margin: 20px 0;
+    flex-wrap: wrap;
+}
+
+.notes-controls input,
+.notes-controls select {
+    padding: 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    background: white;
+    font-size: 14px;
+}
+
+.notes-controls input {
+    flex: 2;
+    min-width: 200px;
+}
+
+.notes-controls select {
+    flex: 1;
+    min-width: 150px;
+}
+
+@media (max-width: 600px) {
+    .notes-controls {
+        flex-direction: column;
+    }
+
+    .notes-controls input,
+    .notes-controls select {
+        width: 100%;
+    }
+}
+
+/* Note Details Page */
+
+.note-details-container {
+    max-width: 850px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+.back-button {
+    background: #475569;
+    margin-bottom: 25px;
+}
+
+.note-details-card {
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+.note-details-card h1 {
+    color: #1e293b;
+    margin-bottom: 20px;
+}
+
+.note-description {
+    color: #475569;
+    line-height: 1.8;
+    white-space: pre-wrap;
+    min-height: 100px;
+}
+
+.note-metadata {
+    margin-top: 25px;
+    padding-top: 15px;
+    border-top: 1px solid #e2e8f0;
+    color: #64748b;
+    font-size: 14px;
+}
+
+.note-details-actions {
+    display: flex;
+    gap: 12px;
+    margin-top: 25px;
+}
+
+.delete-button {
+    background: #dc2626;
+}
+
+.note-card-content {
+    cursor: pointer;
+}
+
+.view-details {
+    display: inline-block;
+    margin-top: 12px;
+    color: #2563eb;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+@media (max-width: 600px) {
+    .note-details-card {
+        padding: 20px;
+    }
+
+    .note-details-actions {
+        flex-direction: column;
+    }
+}
+
+/* Disabled Buttons */
+
+button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+/* Form Validation */
+
+.note-form input:focus,
+.note-form textarea:focus {
+    border-color: #2563eb;
+    outline: none;
+}
+
+/* Error and Success Messages */
+
+.error-message {
+    color: #dc2626;
+    background: #fee2e2;
+    padding: 10px;
+    border-radius: 6px;
+    margin: 12px 0;
+}
+
+.success-message {
+    color: #15803d;
+    background: #dcfce7;
+    padding: 10px;
+    border-radius: 6px;
+    margin: 12px 0;
+}
+
+
+.forgot-password-link {
+    text-align: right;
+    margin: 12px 0 16px;
+}
+
+.forgot-link a,
+.forgot-password-link a {
+    color: var(--accent, #2563eb);
+    font-weight: 600;
+    font-size: 14px;
+    text-decoration: none;
+}
+
+.forgot-link a:hover,
+.forgot-password-link a:hover {
+    text-decoration: underline;
+}
+
+
+.auth-container {
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.auth-card {
+    width: 100%;
+    max-width: 400px;
+    padding: 30px;
+    background: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    box-sizing: border-box;
+}
